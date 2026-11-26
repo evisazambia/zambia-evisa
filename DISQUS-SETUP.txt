@@ -1,0 +1,12 @@
+DISQUS COMMENTS SETUP FOR ZAMBIA EVISA
+
+1. Open Disqus and register your Zambia website (or use an existing Zambia Disqus site).
+2. Open disqus-comments.js in the same folder as index.html.
+3. Replace YOUR_ZAMBIA_DISQUS_SHORTNAME with the EXACT shortname shown in Disqus Settings > General.
+4. Upload ALL the site files including disqus-comments.js to your website or GitHub repository.
+5. Ensure the Website URL in Disqus Settings > General matches your public website URL.
+6. Visit the published website, hard refresh (Ctrl+Shift+R), and test submitting a comment.
+7. If Disqus fails to load, check Disqus configuration, Chrome ad/tracking blockers, and browser Console.
+
+Each page uses its own unique Disqus thread based on its URL path.
+Local file:// viewing does not support Disqus; publish the site first.
